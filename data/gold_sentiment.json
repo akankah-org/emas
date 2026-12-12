@@ -3,7 +3,7 @@
   "avg_compound": 0.399,
   "fear_hits": 0,
   "vonis": "WASPADA (euforia = waspada)",
-  "harga": 3723.11,
+  "harga": 3729.28,
   "harga_src": "swissquote-spot",
   "cot": {
     "date": "2026-12-01",
@@ -11,5 +11,5 @@
     "mm_pct_oi": 26.4,
     "mm_chg_wow": -9117
   },
-  "waktu": "2026-12-11T13:50:25.394445+00:00"
+  "waktu": "2026-12-12T13:47:20.055523+00:00"
 }

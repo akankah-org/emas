@@ -1,13 +1,23 @@
 [
   {
     "source": "FedPress",
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "compound": 0.0,
+    "fear": false,
+    "collected_at": "2026-12-12T13:47:19.587574+00:00"
+  },
+  {
+    "source": "FedPress",
     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "published": "Thu, 10 Dec 2026 16:45:00 GMT",
     "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
     "compound": 0.751,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.963823+00:00"
+    "collected_at": "2026-12-12T13:47:19.587825+00:00"
   },
   {
     "source": "FedPress",
@@ -17,7 +27,7 @@
     "summary": "Federal Reserve issues FOMC statement",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.963933+00:00"
+    "collected_at": "2026-12-12T13:47:19.587900+00:00"
   },
   {
     "source": "FedPress",
@@ -27,7 +37,7 @@
     "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.964113+00:00"
+    "collected_at": "2026-12-12T13:47:19.588065+00:00"
   },
   {
     "source": "FedPress",
@@ -37,7 +47,7 @@
     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
     "compound": 0.735,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.964276+00:00"
+    "collected_at": "2026-12-12T13:47:19.588211+00:00"
   },
   {
     "source": "FedPress",
@@ -47,17 +57,7 @@
     "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
     "compound": 0.791,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.964700+00:00"
-  },
-  {
-    "source": "FedPress",
-    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-    "published": "Wed, 25 Nov 2026 20:00:00 GMT",
-    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-    "compound": 0.0,
-    "fear": false,
-    "collected_at": "2026-12-11T13:50:24.964879+00:00"
+    "collected_at": "2026-12-12T13:47:19.588554+00:00"
   },
   {
     "source": "FedPress",
@@ -67,7 +67,17 @@
     "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
     "compound": 0.832,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965113+00:00"
+    "collected_at": "2026-12-12T13:47:19.588779+00:00"
+  },
+  {
+    "source": "FedPress",
+    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+    "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+    "compound": 0.0,
+    "fear": false,
+    "collected_at": "2026-12-12T13:47:19.588935+00:00"
   },
   {
     "source": "FedPress",
@@ -77,7 +87,7 @@
     "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965271+00:00"
+    "collected_at": "2026-12-12T13:47:19.589070+00:00"
   },
   {
     "source": "FedPress",
@@ -87,7 +97,7 @@
     "summary": "Federal Reserve announces College Fed Challenge winners",
     "compound": 0.778,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965423+00:00"
+    "collected_at": "2026-12-12T13:47:19.589194+00:00"
   },
   {
     "source": "FedPress",
@@ -97,7 +107,7 @@
     "summary": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965645+00:00"
+    "collected_at": "2026-12-12T13:47:19.589417+00:00"
   },
   {
     "source": "FedPress",
@@ -107,7 +117,7 @@
     "summary": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
     "compound": 0.586,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965805+00:00"
+    "collected_at": "2026-12-12T13:47:19.589573+00:00"
   },
   {
     "source": "FedPress",
@@ -117,7 +127,7 @@
     "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.965923+00:00"
+    "collected_at": "2026-12-12T13:47:19.589679+00:00"
   },
   {
     "source": "FedPress",
@@ -127,7 +137,7 @@
     "summary": "Agencies extend comment period for proposed third-party risk management guidance",
     "compound": -0.202,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.966069+00:00"
+    "collected_at": "2026-12-12T13:47:19.589816+00:00"
   },
   {
     "source": "FedPress",
@@ -137,7 +147,7 @@
     "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
     "compound": 0.886,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.966413+00:00"
+    "collected_at": "2026-12-12T13:47:19.590088+00:00"
   },
   {
     "source": "FedPress",
@@ -147,7 +157,7 @@
     "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
     "compound": 0.0,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.966569+00:00"
+    "collected_at": "2026-12-12T13:47:19.590215+00:00"
   },
   {
     "source": "FedPress",
@@ -157,7 +167,7 @@
     "summary": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
     "compound": 0.681,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.966729+00:00"
+    "collected_at": "2026-12-12T13:47:19.590374+00:00"
   },
   {
     "source": "FedPress",
@@ -167,7 +177,7 @@
     "summary": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
     "compound": 0.735,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.966923+00:00"
+    "collected_at": "2026-12-12T13:47:19.590552+00:00"
   },
   {
     "source": "FedPress",
@@ -177,7 +187,7 @@
     "summary": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
     "compound": 0.681,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.967139+00:00"
+    "collected_at": "2026-12-12T13:47:19.590752+00:00"
   },
   {
     "source": "FedPress",
@@ -187,16 +197,6 @@
     "summary": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
     "compound": 0.735,
     "fear": false,
-    "collected_at": "2026-12-11T13:50:24.967287+00:00"
-  },
-  {
-    "source": "FedPress",
-    "title": "Federal Reserve issues FOMC statement",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "published": "Wed, 28 Oct 2026 18:00:00 GMT",
-    "summary": "Federal Reserve issues FOMC statement",
-    "compound": 0.0,
-    "fear": false,
-    "collected_at": "2026-12-11T13:50:24.967386+00:00"
+    "collected_at": "2026-12-12T13:47:19.590894+00:00"
   }
 ]
