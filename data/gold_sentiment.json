@@ -3,7 +3,7 @@
   "avg_compound": 0.214,
   "fear_hits": 0,
   "vonis": "HOLD",
-  "harga": 3574.44,
+  "harga": 3575.71,
   "harga_src": "swissquote-spot",
   "cot": {
     "date": "2026-12-21",
@@ -11,5 +11,5 @@
     "mm_pct_oi": 28.5,
     "mm_chg_wow": -1259
   },
-  "waktu": "2026-12-31T05:09:01.870624+00:00"
+  "waktu": "2027-01-01T05:32:38.767104+00:00"
 }
